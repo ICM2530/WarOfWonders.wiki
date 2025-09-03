@@ -28,8 +28,7 @@ El diagrama de clases representa la estructura principal del videojuego, donde e
 
 El Mapa contiene distintos Puntos de Interés, cada uno con características como clima, altitud y zona, que a su vez pueden almacenar recursos y ser escenario de disputas entre clanes. Las Criaturas cuentan con atributos como fuerza, salud y poderes, mientras que los recursos tienen valores de ataque, defensa, durabilidad y rareza. Por su parte, los Chats, Mensajes y Notificaciones representan los distintos medios de comunicación entre los jugadores y el sistema.
 
-![ProyectoMóvil](https://github.com/user-attachments/assets/8a632fdd-6462-456d-8b6d-9901f78a5e2f)
-
+![ProyectoMóvil](https://github.com/user-attachments/assets/b4b233e7-f9c1-46c7-90a8-a10371b081bd)
 
 # Propuesta de Hardware (Sensores)
 
@@ -55,7 +54,9 @@ Otros sensores aportan mecánicas adicionales vinculadas al entorno físico.
 
 # Prototipos (Mockups)
 
-<img width="862" height="663" alt="Captura de pantalla 2025-09-02 201043" src="https://github.com/user-attachments/assets/f2c6dc1f-5272-4697-b8d3-705877e33a9d" />
+https://www.figma.com/design/AihQsrYGmwnHi9jNKLdsrL/jueguito?node-id=0-1&t=r3LpRxBn1oKCo7k4-1
+
+<img width="565" height="660" alt="image" src="https://github.com/user-attachments/assets/50f08d49-18d7-4ebc-9cbb-c634210a3ced" />
 
 
 # Historias de Usuario
