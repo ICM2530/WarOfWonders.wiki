@@ -22,6 +22,42 @@ El objetivo es incentivar la exploración urbana y comunitaria mediante una expe
 - Figma / Canva: diseño de prototipos y mockups.
 
 
+# Diagrama de Clases Actualizado
+
+El diagrama de clases representa la estructura principal del videojuego, donde el Jugador es el eje central. Este puede pertenecer a un Clan, comunicarse mediante Chats, Mensajes y recibir notificaciones, además de usar Recursos y domesticar Criaturas que se encuentra en el mapa en puntos específicos. Los jugadores recorren un mapa que contiene distintos puntos de interés, los cuales almacenan recursos y sirven como escenario para disputas entre clanes. Asimismo, los combates registran enfrentamientos entre jugadores o grupos, definiendo atacantes, defensores y resultados.
+
+El Mapa contiene distintos Puntos de Interés, cada uno con características como clima, altitud y zona, que a su vez pueden almacenar recursos y ser escenario de disputas entre clanes. Las Criaturas cuentan con atributos como fuerza, salud y poderes, mientras que los recursos tienen valores de ataque, defensa, durabilidad y rareza. Por su parte, los Chats, Mensajes y Notificaciones representan los distintos medios de comunicación entre los jugadores y el sistema.
+
+![ProyectoMóvil](https://github.com/user-attachments/assets/8a632fdd-6462-456d-8b6d-9901f78a5e2f)
+
+
+# Propuesta de Hardware (Sensores)
+
+La propuesta de sensores busca integrar las capacidades del dispositivo móvil con la dinámica del videojuego para enriquecer la experiencia de los usuarios.
+
+- Cámara: El uso de la cámara permite capturar fotografías que se asocian a puntos de interés o centros de clanes, creando además galerías personalizadas.
+- GPS: Se encarga de la localización en tiempo real, lo cual facilita la creación de mapas interactivos, la ubicación de jugadores y la clasificación de criaturas según regiones o países.
+
+<img width="669" height="372" alt="image" src="https://github.com/user-attachments/assets/c49eace7-bbae-4185-9b38-906b5fe52412" />
+
+Otros sensores aportan mecánicas adicionales vinculadas al entorno físico.
+
+- El barómetro, junto con el GPS, permite generar criaturas o recursos exclusivos según altitud y temperatura, agregando realismo y variabilidad geográfica.
+- De forma complementaria, el acelerómetro y giroscopio registran movimientos del dispositivo para acciones activas como atrapar criaturas, además de medir pasos o distancias recorridas, lo que se traduce en recompensas dentro del juego.
+
+<img width="669" height="374" alt="image" src="https://github.com/user-attachments/assets/45c79fed-15d7-4f1f-a232-e79e656460a5" />
+
+- El sensor de luz y el magnetómetro amplían la interacción con el ambiente. El primero determina la aparición de criaturas nocturnas o diurnas en función de la iluminación, e incluso introduce criaturas invisibles que requieren activar la linterna.
+- El segundo detecta variaciones magnéticas en el entorno, habilitando la aparición de metales o criaturas especiales, y en conjunto con el acelerómetro ayuda a orientar el dispositivo.
+
+<img width="666" height="373" alt="image" src="https://github.com/user-attachments/assets/8988c12f-eb40-4bb8-9dac-314757971036" />
+
+
+# Prototipos (Mockups)
+
+<img width="862" height="663" alt="Captura de pantalla 2025-09-02 201043" src="https://github.com/user-attachments/assets/f2c6dc1f-5272-4697-b8d3-705877e33a9d" />
+
+
 # Historias de Usuario
 
 ## Épica 1. Gestión de Cuentas
@@ -198,39 +234,3 @@ Descripción: Como usuario quiero ver anuncios dentro de la app para poder obten
 Criterio de aceptación: El anuncio debe verse completo para poder reclamar la recompensa.
 
 
-# Diagrama de Clases Actualizado
-
-
-Explicación corta de cómo se relacionan las clases principales (ej. Jugador, Partida, Héroe, Batalla).
-
-![ProyectoMóvil](https://github.com/user-attachments/assets/8a632fdd-6462-456d-8b6d-9901f78a5e2f)
-
-
-# Prototipos (Mockups)
-
-Incluir capturas del prototipo hecho en la herramienta elegida (ej. Figma o Canva).
-
-
-## Explica brevemente las decisiones de diseño (colores, estilo, experiencia de usuario).
-
-
-## Demo de Implementación (Android Studio – Jetpack Compose)
-
-Capturas de pantalla o GIFs de la aplicación funcionando.
-
-Explicar qué se logró implementar hasta esta entrega:
-
-Navegación entre pantallas
-
-Interfaz básica de prototipos
-
-Componentes de Compose (botones, textos, listas, etc.)
-
-
-# Organización en GitHub
-
-Enlace al repositorio principal.
-
-Enlace a la Wiki.
-
-Breve explicación de ramas y flujo de trabajo en Git.
