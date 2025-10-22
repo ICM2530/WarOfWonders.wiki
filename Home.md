@@ -63,6 +63,8 @@ https://www.figma.com/design/AihQsrYGmwnHi9jNKLdsrL/jueguito?node-id=0-1&t=r3LpR
 
 ## Épica 1. Gestión de Cuentas
 
+![Imagen de WhatsApp 2025-10-22 a las 08 49 55_2cd62772](https://github.com/user-attachments/assets/f5b05f2b-1a55-447f-b1de-b9f2d17eaf37)
+
 Como usuario quiero poder gestionar mi cuenta dentro de la aplicación para poder acceder a las funcionalidades personalizadas del programa.
 
 ID: 1.1  
@@ -96,6 +98,8 @@ Descripción: Como usuario quiero cerrar sesión para salir de la aplicación de
 Criterio de Aceptación: Al hacer clic en cerrar sesión, el sistema termina la sesión y redirige a la pantalla de inicio.
 
 ## Épica 2. Funcionalidades Sociales y Comunidad
+
+![Imagen de WhatsApp 2025-10-22 a las 08 49 55_43394820](https://github.com/user-attachments/assets/597474ef-ff5e-4aae-a0f2-a4cd6991f826)
 
 Como usuario quiero poder interactuar con otros jugadores a través de clanes, chat y un mapa social, para formar comunidad y colaborar dentro del juego.
 
@@ -137,6 +141,8 @@ Descripción: Como miembro de un clan quiero poder enviar mensajes en un chat pr
 Criterio de Aceptación: Solo los miembros del clan pueden enviar y recibir mensajes.
 
 ## Épica 3. Interacción con el Entorno y el Mapa
+
+![Imagen de WhatsApp 2025-10-22 a las 08 49 55_b55d3c7e|200](https://github.com/user-attachments/assets/7efac986-1eba-415d-8b20-7a49e6be1dd2)
 
 Como usuario quiero explorar el mapa del juego, visualizar elementos importantes y gestionar rutas para interactuar con criaturas, recursos y objetos en el mundo.
 
